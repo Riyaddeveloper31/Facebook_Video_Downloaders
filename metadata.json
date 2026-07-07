@@ -1,0 +1,6 @@
+{
+  "name": "FBReels Hub",
+  "description": "A premium SaaS-style downloader for publicly accessible Facebook videos and reels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
